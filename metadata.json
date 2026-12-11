@@ -1,0 +1,6 @@
+{
+  "name": "MuseTalk Bridge for Windows",
+  "description": "Windows desktop studio client and real-time audio/WebSocket bridge for MuseTalk lip-sync inference servers, TikTok Live AI host, and Gemini neural speech.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
